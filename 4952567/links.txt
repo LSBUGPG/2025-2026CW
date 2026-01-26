@@ -1,0 +1,14 @@
+    Here are the Github links:
+    https://github.com/kingades-maker/Assignment_SuperSpeed
+    https://github.com/kingades-maker/Assignment_Movement
+    https://github.com/kingades-maker/Assignment_Platforms
+    https://github.com/kingades-maker/Platform_Controller
+
+    Components instructions:
+    https://github.com/kingades-maker/Components
+
+    Learning Journal:
+    https://github.com/kingades-maker/learning-journal-2025
+
+    My Work log:
+    https://github.com/kingades-maker/Work-Log/blob/main/log.md
